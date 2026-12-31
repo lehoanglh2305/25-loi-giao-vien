@@ -1,6 +1,6 @@
 # 25 lỗi giáo viên hay mắc, cách tránh và cách sửa
 
-Trang tương tác cho giảng viên đại học và giáo viên mới vào nghề. Biên soạn: Lê Hoàng.
+Trang tương tác cho giảng viên đại học và giáo viên mới vào nghề. Biên soạn: Lê Hoàng, giảng viên tiếng Anh, MA TESOL, University of York.
 
 Trang gồm biểu đồ 44 giáo viên kể lại lỗi của mình, 25 lỗi xếp theo năm nhóm, mười sáu tình huống, sáu bước sửa sai khi đã lỡ, công cụ soạn lời xin lỗi, câu nói thay thế, bảng tự đánh giá và kế hoạch để in. Câu trả lời chỉ lưu trên trình duyệt của người dùng.
 
